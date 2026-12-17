@@ -147,6 +147,24 @@ footer{border-top:1px solid var(--rule);padding:24px 0 48px;font:400 13px var(--
       <p>Exact (Monte-Carlo-free) mean-squared error for adaptive quantum sensing, and a closed-form calibration-regret law within 3.6% of the exact result. Replayed on 409,600 recorded ibm_fez shots: model-free calibration beat an uncalibrated sensor in 68% of 75 cells.</p>
       <ul class="tags"><li>quantum metrology</li><li>Fisher information</li><li>ibm_fez</li><li>IBM Quantum</li></ul>
     </article>
+    <article class="card" id="r10">
+      <div class="row"><span class="pill wait">Under review</span><span>Computational Materials Science</span><span>Sole author · Zenodo DOI 10.5281/zenodo.24723734 (data embargoed)</span></div>
+      <h3>A lightweight, strictly local universal interatomic potential with exactly decomposable elastic response</h3>
+      <p>280k-parameter potential trained in 9.5 h on one 16 GB GPU; 12.6–18.1× faster and 10.6–13.9× less memory than MACE-MP-0 and CHGNet at 512 atoms; F1 0.577 on a Matbench-Discovery subset; exact interaction-class decomposition of elastic constants.</p>
+      <ul class="tags"><li>ML potentials</li><li>AI for science</li></ul>
+    </article>
+    <article class="card" id="r11">
+      <div class="row"><span class="pill wait">In preparation</span><span>Digital Discovery (RSC)</span><span>with S. Bokil · Zenodo DOI 10.5281/zenodo.24709502 (data embargoed)</span></div>
+      <h3>Frozen universal-potential embeddings with tabular in-context learning give top-ranked predictions of electronic and energetic materials properties</h3>
+      <p>One fixed configuration ranks first on 7 of 9 public leaderboards; Holm-significant error cuts of 10.6% (dielectric) and 10.5% (jdft2d).</p>
+      <ul class="tags"><li>materials ML</li><li>TabPFN</li><li>MACE</li></ul>
+    </article>
+    <article class="card" id="r12">
+      <div class="row"><span class="pill wait">Under review</span><span>Pattern Recognition and Image Analysis</span><span>Sole author · Zenodo DOI 10.5281/zenodo.24728711 (data embargoed)</span></div>
+      <h3>Mixed-precision weight quantization of CLIP for image–text retrieval: Fisher-type allocation helps modestly, loss-curvature criteria fail</h3>
+      <p>Pre-registered study on COCO-5k: group-wise GPTQ cuts 4-bit retrieval-score loss to 1.7% versus 23.4% for per-channel rounding; Fisher-type allocation beat the best uniform GPTQ in 5 of 6 cases (+7.8–35.2 RSUM).</p>
+      <ul class="tags"><li>quantization</li><li>CLIP</li></ul>
+    </article>
     <article class="card" id="r9">
       <div class="row"><span class="pill wait">In preparation</span><span>Manuscript</span><span>Sole author</span></div>
       <h3>DeltaMem: gated-delta-rule memory for sequential recommendation</h3>
@@ -163,9 +181,9 @@ footer{border-top:1px solid var(--rule);padding:24px 0 48px;font:400 13px var(--
 
 
     <article class="card" id="r3">
-      <div class="row"><span class="pill done">Manuscript complete</span><span>Under submission; target: Physical Review Materials</span><span>with V. P. Pawar</span></div>
+      <div class="row"><span class="pill wait">Submitted</span><span>Physical Review Materials</span><span>with V. Pawar · Zenodo DOI 10.5281/zenodo.24719641 (data embargoed)</span></div>
       <h3>Solute decorations that trap radiation point defects in austenitic Fe–20Cr–10Ni: an active-learning cluster-expansion QUBO with classical, simulated-quantum and gate-model quantum optimization</h3>
-      <p>Mentor: Dr. Manisha Kulthe, Head of Metallurgy, COEP Tech (June 2025 to December 2026). An active-learning cluster-expansion QUBO workflow validated against EAM, benchmarking classical, simulated-quantum and IBM gate-model QAOA solvers for radiation-defect trapping, with a Quantum ESPRESSO sign test and hardware runs on IBM Quantum (ibm_fez).</p>
+      <p>Mentor: Dr. Manisha Kulthe, Head of Metallurgy, COEP Tech. Optimized Cr/Ni decorations cut vacancy formation energy by 0.67 eV (Hedges’ |g| ≈ 13) and deepened SIA traps by 1.8 eV versus chemistry-matched random controls; parallel tempering found the exact ground state on every enumerable instance; constraint-preserving QAOA on ibm_fez gave 3.8× ground-state enrichment.</p>
       <ul class="tags"><li>QUBO</li><li>QAOA</li><li>quantum annealing</li><li>cluster expansion</li><li>Quantum ESPRESSO</li><li>Qiskit</li></ul>
     </article>
 
@@ -331,7 +349,7 @@ footer{border-top:1px solid var(--rule);padding:24px 0 48px;font:400 13px var(--
   var work=[
    {id:'r1',t:'Spectral bounds',s:'Under review · reset-gated quantum recurrent maps'},
    {id:'r2',t:'Quantum memory',s:'Under submission · tracking drifting sources on hardware'},
-   {id:'r3',t:'Fe–Cr–Ni QUBO',s:'Manuscript complete · QUBO + QAOA on IBM hardware'},
+   {id:'r3',t:'Fe–Cr–Ni QUBO',s:'Submitted to PRM · QUBO + QAOA on ibm_fez'},
    {id:'r4',t:'Adaptive sensing',s:'Submitted to QIP · when does calibration pay?'},
    {id:'r5',t:'CertiPES',s:'In preparation · certified PES simulation'},
    {id:'p1',t:'Traffic QAOA',s:'Public code · Qiskit Fall Fest 2026'},
